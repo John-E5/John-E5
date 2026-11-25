@@ -41,6 +41,9 @@ Right now that's **[drift-ci](https://github.com/Drift-CI/drift-ci)**. It runs y
 <!-- BLOG:END -->
 
 <!-- OSS:START -->
+### Recent open-source contributions
+
+- [tugkanboz/awesome-ai-testing](https://github.com/tugkanboz/awesome-ai-testing): [Add: drift-ci](https://github.com/tugkanboz/awesome-ai-testing/pull/192)
 <!-- OSS:END -->
 
 ### Elsewhere
